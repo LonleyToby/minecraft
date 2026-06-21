@@ -14,6 +14,7 @@
       "minecraft:dark_forest": "2026-01-26 20:55:19 -0500",
       "minecraft:forest": "2026-01-03 13:13:04 -0500",
       "minecraft:river": "2026-01-02 22:19:38 -0500",
+      "minecraft:lukewarm_ocean": "2026-06-05 16:48:22 -0400",
       "minecraft:dripstone_caves": "2026-01-09 22:39:02 -0500",
       "minecraft:deep_cold_ocean": "2026-01-06 13:31:13 -0500",
       "minecraft:old_growth_birch_forest": "2026-01-03 13:30:41 -0500",
@@ -4364,6 +4365,30 @@
   "minecraft:adventure/voluntary_exile": {
     "criteria": {
       "voluntary_exile": "2026-05-03 14:24:40 -0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/activator_rail": {
+    "criteria": {
+      "has_rail": "2026-06-05 17:30:49 -0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/detector_rail": {
+    "criteria": {
+      "has_rail": "2026-06-05 17:30:49 -0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/powered_rail": {
+    "criteria": {
+      "has_rail": "2026-06-05 17:30:49 -0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pink_dye_from_peony": {
+    "criteria": {
+      "has_peony": "2026-06-08 12:39:57 -0400"
     },
     "done": true
   },
